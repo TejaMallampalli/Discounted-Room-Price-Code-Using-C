@@ -1,0 +1,84 @@
+#include<stdio.h>
+
+int main(){
+    
+    int month;
+    int room_type;
+    int no_of_rooms;
+    int no_of_days;
+    int final_amount;
+    int discount_amount;
+    
+    printf("\nEnter Month Number: ");
+    scanf("%i", &month);
+    
+    printf("\n1.Basic (1000/- per Night)");
+    printf("\n2.Studio(2000/- per Night)");
+    printf("\n3.Appartment(3000/- per Night)");
+    printf("\n4.Individual Villa(8000/- per Night)");
+    
+    printf("\nEnter Room type: ");
+    scanf("%i", &room_type);
+    
+    printf("\nEnter No of Rooms: ");
+    scanf("%i", &no_of_rooms);
+    
+    printf("\nEnter No of days: ");
+    scanf("%i", &no_of_days);
+    
+    if(room_type == 1){
+        
+        room_type = 1000;
+    
+    }else if(room_type == 2){
+        
+        room_type = 2000;
+    
+    }else if(room_type == 3){
+        
+        room_type = 5000;
+    
+    }else if(room_type == 4){
+        
+        room_type = 8000;
+    }
+    
+    final_amount = room_type * no_of_rooms * no_of_days;
+    
+    
+    if( month < 3){
+        
+    discount_amount = final_amount-(final_amount * 5/100) ;
+    final_amount = discount_amount;
+    printf("%i",final_amount);
+    }
+    
+    if( month > 3 && month < 5){
+        
+    discount_amount = final_amount-(final_amount * 10/100) ;
+    final_amount = discount_amount;
+    printf("%i",final_amount);
+    }
+    
+    if( month > 5 && month < 9 ){
+        
+    discount_amount = final_amount-(final_amount * 20/100) ;
+    final_amount = discount_amount;
+    printf("%i",final_amount);
+    }
+    
+    if( month > 9 && month < 11){
+        
+    discount_amount = final_amount-(final_amount * 15/100) ;
+    final_amount = discount_amount;
+    printf("%i",final_amount);
+    }
+    
+    if( month = 12){
+        
+    discount_amount = final_amount-(final_amount * 15/100) ;
+    final_amount = discount_amount;
+    printf("%i",final_amount);
+    }
+    
+}
